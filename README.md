@@ -33,7 +33,7 @@ I am deeply passionate about crafting high-performance web applications and buil
 
 <br/><br/>
 
-Currently, I'm focusing my energy on database design to deployment, and leveraging AI developer tools (Google AI Studio, Gemini API) to accelerate delivery. My technical playground revolves around React, Node.js, local AI deployments, and building open-source npm packages!
+Currently, I'm focusing my energy on database design to deployment. My technical playground revolves around React, Node.js, local AI deployments, and building open-source npm packages!
 
 </td>
 <td width="30%" align="center" valign="middle">
