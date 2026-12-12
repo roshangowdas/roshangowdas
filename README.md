@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="./poster.png" alt="Header Poster" width="100%" />
 </div>
@@ -166,22 +165,13 @@ Currently, I'm focusing my energy on database design to deployment. My technical
 <sub>IDE & Developer Extensions</sub>
 </td>
 <td align="center" width="25%">
-<span style="font-size:40px;">⭐</span>
-<br/>
+<img src="https://www.google.com/s2/favicons?domain=antigravity.google&sz=128" width="48" alt="Antigravity AI" />
+<br/><br/>
 <b>Antigravity AI</b>
 <br/>
 <sub>Advanced Agentic Coding</sub>
 </td>
 <td align="center" width="25%">
-<span style="font-size:40px;">✨</span>
-<br/>
-<b>Gemini AI & Studio</b>
-<br/>
-<sub>Generative AI Integration</sub>
-</td>
-</tr>
-<tr>
-<td align="center" colspan="4">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" width="48" alt="NPM" />
 <br/><br/>
 <b>NPM Publishing</b>
