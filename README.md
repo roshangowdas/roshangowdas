@@ -1,33 +1,29 @@
 
-<!-- ================================================== -->
-<!--                    HEADER                          -->
-<!-- ================================================== -->
+<!-- ================= HEADER ================= -->
 
 <div align="center">
-  <img src="./poster.png" alt="Roshan Gowda" width="100%" />
+  <img src="./poster.png" alt="Roshan Gowda Header" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/roshan-gowda-s-378343283/"><img src="https://img.shields.io/badge/LinkedIn-10152F?style=for-the-badge&logo=linkedin&logoColor=00D9FF" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/roshan-gowda-s-378343283/"><img src="https://img.shields.io/badge/LinkedIn-10152F.svg?style=for-the-badge&logo=linkedin&logoColor=00D9FF" alt="LinkedIn"/></a>
   &nbsp;
-  <a href="https://www.npmjs.com/~roshan__gowda"><img src="https://img.shields.io/badge/NPM-10152F?style=for-the-badge&logo=npm&logoColor=FF79C6" alt="NPM"/></a>
+  <a href="https://www.npmjs.com/~roshan__gowda"><img src="https://img.shields.io/badge/NPM-10152F.svg?style=for-the-badge&logo=npm&logoColor=FF79C6" alt="NPM"/></a>
   &nbsp;
-  <a href="https://leetcode.com/u/roshangowda/"><img src="https://img.shields.io/badge/LeetCode-10152F?style=for-the-badge&logo=leetcode&logoColor=FFC857" alt="LeetCode"/></a>
+  <a href="https://leetcode.com/u/roshangowda/"><img src="https://img.shields.io/badge/LeetCode-10152F.svg?style=for-the-badge&logo=leetcode&logoColor=FFC857" alt="LeetCode"/></a>
   &nbsp;
-  <a href="mailto:0243roshan@gmail.com"><img src="https://img.shields.io/badge/Email-10152F?style=for-the-badge&logo=gmail&logoColor=00D9FF" alt="Email"/></a>
+  <a href="mailto:0243roshan@gmail.com"><img src="https://img.shields.io/badge/0243ROSHAN-10152F.svg?style=for-the-badge&logo=gmail&logoColor=00D9FF" alt="Email"/></a>
   &nbsp;
-  <a href="https://www.instagram.com/roshan__gowda/"><img src="https://img.shields.io/badge/Instagram-10152F?style=for-the-badge&logo=instagram&logoColor=FF79C6" alt="Instagram"/></a>
+  <a href="https://www.instagram.com/roshan__gowda/"><img src="https://img.shields.io/badge/Instagram-10152F.svg?style=for-the-badge&logo=instagram&logoColor=FF79C6" alt="Instagram"/></a>
   &nbsp;
-  <a href="https://roshangowda-s.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-10152F?style=for-the-badge&logo=vercel&logoColor=00D9FF" alt="Portfolio"/></a>
+  <a href="https://roshangowda-s.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-10152F.svg?style=for-the-badge&logo=vercel&logoColor=00D9FF" alt="Portfolio"/></a>
 </div>
 
 <br/>
 
-<!-- ================================================== -->
-<!--                    ABOUT ME                        -->
-<!-- ================================================== -->
+<!-- ================= ABOUT ME ================= -->
 
 <div align="center">
   <h2>ABOUT ME</h2>
@@ -38,7 +34,7 @@
 
 <table width="100%" border="1" bordercolor="#343C68" cellpadding="14" cellspacing="0">
 <tr>
-<td width="68%" align="center" valign="middle" bgcolor="#0B1028">
+<td width="68%" valign="middle" align="left" bgcolor="#0B1028">
 
 <h2>❯ Hey there! I'm Roshan</h2>
 
@@ -61,9 +57,7 @@ Currently, I'm focusing my energy on database design to deployment. My technical
 
 <br/>
 
-<!-- ================================================== -->
-<!--                 TECHNICAL ARSENAL                  -->
-<!-- ================================================== -->
+<!-- ================= TECHNICAL ARSENAL ================= -->
 
 <div align="center">
   <h2>TECHNICAL ARSENAL</h2>
@@ -81,7 +75,7 @@ Currently, I'm focusing my energy on database design to deployment. My technical
   FRONTEND ARCHITECTURE
 </h3>
 
-<table width="100%" border="1" bordercolor="#343C68" cellpadding="14" cellspacing="0">
+<table width="100%" border="1" bordercolor="#343C68" cellpadding="12" cellspacing="0">
 <tr>
 <td width="33%" align="center" bgcolor="#0B1028">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="44" height="44" alt="React"/>
@@ -109,14 +103,14 @@ Currently, I'm focusing my energy on database design to deployment. My technical
 
 <br/>
 
-<!-- BACKEND AND DATABASES -->
+<!-- BACKEND -->
 
 <h3 align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="22" height="22" alt="Node.js"/>
   BACKEND & DATABASES
 </h3>
 
-<table width="100%" border="1" bordercolor="#343C68" cellpadding="14" cellspacing="0">
+<table width="100%" border="1" bordercolor="#343C68" cellpadding="12" cellspacing="0">
 <tr>
 <td width="25%" align="center" bgcolor="#0B1028">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="44" height="44" alt="Node.js"/>
@@ -167,7 +161,7 @@ Currently, I'm focusing my energy on database design to deployment. My technical
   CORE LANGUAGES
 </h3>
 
-<table width="100%" border="1" bordercolor="#343C68" cellpadding="14" cellspacing="0">
+<table width="100%" border="1" bordercolor="#343C68" cellpadding="12" cellspacing="0">
 <tr>
 <td width="50%" align="center" bgcolor="#0B1028">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript"/>
@@ -195,7 +189,7 @@ Currently, I'm focusing my energy on database design to deployment. My technical
   DEVELOPER TOOLS & AI
 </h3>
 
-<table width="100%" border="1" bordercolor="#343C68" cellpadding="14" cellspacing="0">
+<table width="100%" border="1" bordercolor="#343C68" cellpadding="12" cellspacing="0">
 <tr>
 <td width="25%" align="center" bgcolor="#0B1028">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="44" height="44" alt="Git"/>
@@ -230,9 +224,7 @@ Currently, I'm focusing my energy on database design to deployment. My technical
 
 <br/>
 
-<!-- ================================================== -->
-<!--                 GITHUB ANALYTICS                   -->
-<!-- ================================================== -->
+<!-- ================= GITHUB ANALYTICS ================= -->
 
 <div align="center">
   <h2>GITHUB ANALYTICS</h2>
@@ -243,13 +235,23 @@ Currently, I'm focusing my energy on database design to deployment. My technical
 
 <br/>
 
+<!-- GITHUB STATS -->
+
 <div align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=roshangowdas&theme=dark&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" width="100%"/>
 </div>
 
+<br/>
+
+<!-- GITHUB STREAK -->
+
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=roshangowdas&theme=dark&hide_border=true" alt="GitHub Streak" width="100%"/>
 </div>
+
+<br/>
+
+<!-- TOP LANGUAGES -->
 
 <div align="center">
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=roshangowdas&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages"/>
@@ -257,9 +259,7 @@ Currently, I'm focusing my energy on database design to deployment. My technical
 
 <br/>
 
-<!-- ================================================== -->
-<!--               CONTRIBUTION ACTIVITY                -->
-<!-- ================================================== -->
+<!-- ================= CONTRIBUTION ACTIVITY ================= -->
 
 <div align="center">
   <h2>CONTRIBUTION ACTIVITY</h2>
@@ -274,8 +274,11 @@ Currently, I'm focusing my energy on database design to deployment. My technical
 
 <br/>
 
+<!-- CONTRIBUTION SNAKE -->
+
 <div align="center">
   <h3>CONTRIBUTION MATRIX</h3>
+
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/roshangowdas/roshangowdas/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roshangowdas/roshangowdas/output/github-contribution-grid-snake.svg">
@@ -285,9 +288,7 @@ Currently, I'm focusing my energy on database design to deployment. My technical
 
 <br/>
 
-<!-- ================================================== -->
-<!--                    DEV QUOTE                       -->
-<!-- ================================================== -->
+<!-- ================= DEV QUOTE ================= -->
 
 <div align="center">
   <h2>RANDOM DEV QUOTE</h2>
@@ -296,13 +297,12 @@ Currently, I'm focusing my energy on database design to deployment. My technical
 
 <br/>
 
-<!-- ================================================== -->
-<!--                      FOOTER                        -->
-<!-- ================================================== -->
+<!-- ================= FOOTER ================= -->
 
 <div align="center">
 
   <h2>THANKS FOR VISITING MY PROFILE!</h2>
+
   <sub>BUILDING · LEARNING · INNOVATING</sub>
 
   <br/><br/>
