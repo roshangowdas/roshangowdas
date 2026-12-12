@@ -1,28 +1,45 @@
+
 <div align="center">
   <img src="./poster.png" alt="Header Poster" width="100%" />
 </div>
 
 <br/>
-<br/>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/roshan-gowda-s-378343283/"><img src="https://img.shields.io/badge/LinkedIn-%23090914.svg?style=for-the-badge&logo=linkedin&logoColor=00e5ff" alt="LinkedIn"></a> &nbsp;&nbsp;
-  <a href="https://www.npmjs.com/~roshan__gowda"><img src="https://img.shields.io/badge/NPM-%23090914.svg?style=for-the-badge&logo=npm&logoColor=ff007f" alt="NPM"></a> &nbsp;&nbsp;
-  <a href="https://leetcode.com/u/roshangowda/"><img src="https://img.shields.io/badge/LeetCode-%23090914.svg?style=for-the-badge&logo=leetcode&logoColor=ffaa00" alt="LeetCode"></a> &nbsp;&nbsp;
-  <a href="mailto:0243roshan@gmail.com"><img src="https://img.shields.io/badge/0243ROSHAN-%23090914.svg?style=for-the-badge&logo=gmail&logoColor=00e5ff" alt="Email"></a> &nbsp;&nbsp;
-  <a href="https://www.instagram.com/roshan__gowda/"><img src="https://img.shields.io/badge/Instagram-%23090914.svg?style=for-the-badge&logo=instagram&logoColor=ff007f" alt="Instagram"></a> &nbsp;&nbsp;
-  <a href="https://roshangowda-s.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-%23090914.svg?style=for-the-badge&logo=vercel&logoColor=00e5ff" alt="Portfolio"></a>
+
+  <a href="https://www.linkedin.com/in/roshan-gowda-s-378343283/"><img src="https://img.shields.io/badge/LinkedIn-252830.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="https://www.npmjs.com/~roshan__gowda"><img src="https://img.shields.io/badge/NPM-252830.svg?style=for-the-badge&logo=npm&logoColor=white" alt="NPM"></a>
+  &nbsp;
+  <a href="https://leetcode.com/u/roshangowda/"><img src="https://img.shields.io/badge/LeetCode-252830.svg?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
+  &nbsp;
+  <a href="mailto:0243roshan@gmail.com"><img src="https://img.shields.io/badge/Email-252830.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  &nbsp;
+  <a href="https://www.instagram.com/roshan__gowda/"><img src="https://img.shields.io/badge/Instagram-252830.svg?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  &nbsp;
+  <a href="https://roshangowda-s.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-252830.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+
 </div>
 
 <br/>
 
 ---
 
-<h2 align="center">❯ Hey there! I'm Roshan 👋</h2>
+<h2 align="center">◈ ABOUT ME</h2>
+
+<div align="center">
 
 <table>
 <tr>
-<td width="70%" valign="middle">
+<td align="center">
+
+<br/>
+
+<img src="./tech-animation.svg" alt="Animated Neon Terminal" width="190" />
+
+<br/>
+
+<h2>❯ Hey there! I'm Roshan 👋</h2>
 
 <b>Information Science undergraduate specializing in full-stack MERN development.</b>
 
@@ -34,179 +51,231 @@ I am deeply passionate about crafting high-performance web applications and buil
 
 Currently, I'm focusing my energy on database design to deployment. My technical playground revolves around React, Node.js, local AI deployments, and building open-source npm packages!
 
-</td>
-<td width="30%" align="center" valign="middle">
-<img src="./tech-animation.svg" alt="Animated Neon Terminal" width="220" />
+<br/>
+
 </td>
 </tr>
 </table>
 
+</div>
+
 ---
 
-<h2 align="center">🛠️ TECH SKILLS</h2>
+<h2 align="center">◈ TECH SKILLS</h2>
 
 <br/>
 
-<h3 align="center">🌐 Frontend Architecture</h3>
+<h3 align="center">01 / 🌐 Frontend Architecture</h3>
 
 <table align="center">
 <tr>
+
 <td align="center" width="33%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="48" alt="React" />
+<br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="48" alt="React"/>
 <br/><br/>
 <b>React.js</b>
 <br/>
 <sub>Component-Based UI Architecture</sub>
+<br/><br/>
 </td>
+
 <td align="center" width="33%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="48" alt="HTML5" />
+<br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="48" alt="HTML5"/>
 <br/><br/>
 <b>HTML5</b>
 <br/>
 <sub>Semantic Web Structure</sub>
+<br/><br/>
 </td>
+
 <td align="center" width="33%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="48" alt="CSS3" />
+<br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="48" alt="CSS3"/>
 <br/><br/>
 <b>CSS3</b>
 <br/>
 <sub>Modern Responsive Layouts</sub>
+<br/><br/>
 </td>
+
 </tr>
 </table>
 
 <br/>
 
-<h3 align="center">⚙️ Backend & Databases</h3>
+<h3 align="center">02 / ⚙️ Backend & Databases</h3>
 
 <table align="center">
 <tr>
+
 <td align="center" width="25%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="48" alt="Node.js" />
+<br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="48" alt="Node.js"/>
 <br/><br/>
 <b>Node.js</b>
 <br/>
 <sub>Event-Driven Server Runtime</sub>
+<br/><br/>
 </td>
+
 <td align="center" width="25%">
-<img src="https://cdn.simpleicons.org/express/white" width="48" alt="Express" />
+<br/>
+<img src="https://cdn.simpleicons.org/express/white" width="48" alt="Express"/>
 <br/><br/>
 <b>Express.js</b>
 <br/>
 <sub>RESTful API Framework</sub>
+<br/><br/>
 </td>
+
 <td align="center" width="25%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="48" alt="MongoDB" />
+<br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="48" alt="MongoDB"/>
 <br/><br/>
 <b>MongoDB</b>
 <br/>
 <sub>Document NoSQL Data Schemas</sub>
+<br/><br/>
 </td>
+
 <td align="center" width="25%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="48" alt="Supabase" />
+<br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="48" alt="Supabase"/>
 <br/><br/>
 <b>Supabase</b>
 <br/>
 <sub>Open Source Firebase Alternative</sub>
+<br/><br/>
 </td>
+
 </tr>
+
 <tr>
 <td align="center" colspan="4">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="48" alt="Firebase" />
+<br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="48" alt="Firebase"/>
 <br/><br/>
 <b>Firebase</b>
 <br/>
 <sub>Auth & Firestore Cloud Database</sub>
+<br/><br/>
 </td>
 </tr>
 </table>
 
 <br/>
 
-<h3 align="center">💻 Core Languages</h3>
+<h3 align="center">03 / 💻 Core Languages</h3>
 
 <table align="center">
 <tr>
+
 <td align="center" width="50%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48" alt="JavaScript" />
+<br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48" alt="JavaScript"/>
 <br/><br/>
 <b>JavaScript</b>
 <br/>
 <sub>ES6+ Asynchronous Logic & APIs</sub>
+<br/><br/>
 </td>
+
 <td align="center" width="50%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="48" alt="Java" />
+<br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="48" alt="Java"/>
 <br/><br/>
 <b>Java</b>
 <br/>
 <sub>Object-Oriented Programming</sub>
+<br/><br/>
 </td>
+
 </tr>
 </table>
 
 <br/>
 
-<h3 align="center">🧠 Developer Tools & AI</h3>
+<h3 align="center">04 / 🧠 Developer Tools & AI</h3>
 
 <table align="center">
 <tr>
+
 <td align="center" width="25%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="48" alt="Git" />
+<br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="48" alt="Git"/>
 <br/><br/>
 <b>Git & GitHub</b>
 <br/>
 <sub>Branching, PRs & CI/CD Workflows</sub>
+<br/><br/>
 </td>
+
 <td align="center" width="25%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="48" alt="VS Code" />
+<br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="48" alt="VS Code"/>
 <br/><br/>
 <b>VS Code</b>
 <br/>
 <sub>IDE & Developer Extensions</sub>
+<br/><br/>
 </td>
+
 <td align="center" width="25%">
-<img src="https://www.google.com/s2/favicons?domain=antigravity.google&sz=128" width="48" alt="Antigravity AI" />
+<br/>
+<img src="https://www.google.com/s2/favicons?domain=antigravity.google&sz=128" width="48" alt="Antigravity AI"/>
 <br/><br/>
 <b>Antigravity AI</b>
 <br/>
 <sub>Advanced Agentic Coding</sub>
+<br/><br/>
 </td>
+
 <td align="center" width="25%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" width="48" alt="NPM" />
+<br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" width="48" alt="NPM"/>
 <br/><br/>
 <b>NPM Publishing</b>
 <br/>
 <sub>Package Management</sub>
+<br/><br/>
 </td>
+
 </tr>
 </table>
 
 ---
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">◈ GITHUB ANALYTICS</h2>
 
 <br/>
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=roshangowdas&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+<img src="https://github-readme-stats.shion.dev/api?username=roshangowdas&theme=transparent&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=roshangowdas&theme=dark&hide_border=false" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=roshangowdas&theme=transparent&hide_border=true" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=roshangowdas&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=roshangowdas&theme=transparent&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
 
 <br/><br/>
 
-<!-- 30-Day Activity Graph -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=roshangowdas&theme=tokyonight" alt="GitHub Activity Graph" width="95%" />
+<!-- GitHub Activity -->
+
+<h3>◈ CONTRIBUTION ACTIVITY</h3>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=roshangowdas&theme=github_dark" alt="GitHub Activity Graph" width="95%" />
 
 <br/><br/>
 
 <!-- Contribution Snake Animation -->
+
+<h3>◈ CONTRIBUTION MATRIX</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/roshangowdas/roshangowdas/output/github-contribution-grid-snake-dark.svg">
@@ -218,22 +287,34 @@ Currently, I'm focusing my energy on database design to deployment. My technical
 
 ---
 
-<h2 align="center">✍️ Random Dev Quote</h2>
+<h2 align="center">◈ RANDOM DEV QUOTE</h2>
+
+<br/>
 
 <div align="center">
-  <br/>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Quote" width="90%" />
-  <br/><br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Quote" width="90%" />
+
 </div>
+
+<br/>
 
 ---
 
 <div align="center">
 
-<h3>Thanks for visiting my profile! 👋</h3>
+<h2>THANKS FOR VISITING! 👋</h2>
+
+<sub>Building • Learning • Innovating</sub>
+
+<br/><br/>
 
 <a href="https://roshangowda-s.vercel.app/">
-  <img src="https://komarev.com/ghpvc/?username=roshangowda&icon=0&color=090914&label_color=090914&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=roshangowda&icon=0&color=252830&label_color=252830&style=for-the-badge" alt="Profile Views" />
 </a>
+
+<br/><br/>
+
+<sub>ROSHAN GOWDA · INFORMATION SCIENCE</sub>
 
 </div>
