@@ -202,7 +202,7 @@ Currently, I'm focusing my energy on database design to deployment. My technical
 <br/><br/>
 
 <!-- 30-Day Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=roshangowdas&bg_color=090914&color=00e5ff&line=00e5ff&point=ff007f&area=true&hide_border=false" alt="GitHub Activity Graph" width="95%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=roshangowdas&theme=tokyonight" alt="GitHub Activity Graph" width="95%" />
 
 <br/><br/>
 
