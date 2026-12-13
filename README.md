@@ -25,13 +25,7 @@
 <td width="70%" valign="middle">
 
 <b>Information Science undergraduate specializing in full-stack MERN development.</b>
-
-<br/><br/>
-
 I am deeply passionate about crafting high-performance web applications and building multi-user platforms end-to-end.
-
-<br/><br/>
-
 Currently, I'm focusing my energy on database design to deployment. My technical playground revolves around React, Node.js, local AI deployments, and building open-source npm packages!
 
 </td>
